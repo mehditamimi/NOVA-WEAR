@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA WEAR | فروشگاه پوشاک</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- نوار اطلاع رسانی -->
+    <div class="topbar">
+        <p>ارسال رایگان برای سفارش‌های بالای ۲ میلیون تومان</p>
+    </div>
+
+
+    <!-- هدر سایت -->
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <!-- لوگو -->
+            <a href="#" class="brand">
+                <span class="brand-name">NOVA</span>
+                <span class="brand-subtitle">WEAR</span>
+            </a>
+
+            <!-- منوی همبرگری موبایل -->
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger" aria-label="باز کردن منو">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="main-nav">
+
+    <a href="index.html" class="nav-link active">
+        صفحه اصلی
+    </a>
+
+    <!-- منوی مردانه -->
+
+    <div class="nav-dropdown">
+
+        <a href="#categories" class="nav-link">
+            مردانه
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+
+        <div class="dropdown-menu">
+
+            <a href="#products">تیشرت و پولوشرت</a>
+            <a href="#products">پیراهن مردانه</a>
+            <a href="#products">شلوار و جین</a>
+            <a href="#products">هودی و سویشرت</a>
+
+            <a href="shop.html" class="view-all">
+             مشاهده همه محصولات
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- منوی زنانه -->
+
+    <div class="nav-dropdown">
+
+        <a href="#categories" class="nav-link">
+            زنانه
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+
+        <div class="dropdown-menu">
+
+            <a href="#products">مانتو و کت</a>
+            <a href="#products">تیشرت و بلوز</a>
+            <a href="#products">شلوار زنانه</a>
+            <a href="#products">کیف و اکسسوری</a>
+
+            <a href="shop.html" class="view-all">
+             مشاهده همه محصولات
+            </a>
+
+        </div>
+
+    </div>
+
+    <a href="shop.html" class="nav-link">
+        فروشگاه
+    </a>
+
+    <a href="#sale" class="nav-link">
+        تخفیف‌ها
+    </a>
+
+</nav>
+
+
+            <!-- امکانات هدر -->
+            <div class="header-actions">
+
+    <a href="shop.html"
+       class="action-icon"
+       title="جستجو"
+       aria-label="جستجو">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+    </a>
+
+    <a href="login.html"
+       class="action-icon"
+       title="حساب کاربری"
+       aria-label="حساب کاربری">
+
+        <i class="fa-regular fa-user"></i>
+
+    </a>
+
+    <a href="cart.html"
+       class="action-icon shopping-icon"
+       title="سبد خرید"
+       aria-label="سبد خرید">
+
+        <i class="fa-solid fa-bag-shopping"></i>
+
+        <span class="shopping-count">۰</span>
+
+    </a>
+
+</div>
+
+        </div>
+
+    </header>
+
+
+    <!-- محتوای اصلی سایت -->
+    <main>
+
+
+        <!-- =========================
+             HERO SECTION
+        ========================== -->
+
+        <section class="hero-section">
+
+            <div class="hero-container">
+
+
+                <!-- متن بنر -->
+                <div class="hero-content">
+
+                    <span class="hero-eyebrow">
+                        NEW COLLECTION 2026
+                    </span>
+
+                    <h1 class="hero-title">
+                        استایل متفاوت،
+                        <br>
+                        انتخاب متفاوت.
+                    </h1>
+
+                    <p class="hero-description">
+                        جدیدترین کالکشن پوشاک NOVA WEAR را
+                        کشف کنید و استایل شخصی خودتان را بسازید.
+                    </p>
+
+
+                    <!-- دکمه ها -->
+                    <div class="hero-buttons">
+
+                        <a href="#products" class="btn-primary">
+                            مشاهده محصولات
+                        </a>
+
+                        <a href="#categories" class="btn-secondary">
+                            دسته‌بندی‌ها
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-note">
+                        کیفیت بالا | طراحی خاص | انتخاب هوشمندانه
+                    </div>
+
+                </div>
+
+
+                <!-- تصویر بنر -->
+                <div class="hero-image">
+
+                    <img
+                        src="images/hero.png"
+                        alt="کالکشن جدید پوشاک NOVA WEAR"
+                    >
+
+                    <div class="image-label">
+                        NOVA COLLECTION
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             CATEGORIES SECTION
+        ========================== -->
+
+        <section class="categories-section" id="categories">
+
+            <div class="categories-container">
+
+
+                <!-- عنوان دسته بندی -->
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-eyebrow">
+                            EXPLORE NOVA
+                        </span>
+                         <h2>
+                            دسته‌بندی محصولات
+                        </h2>
+
+                        <p>
+                            استایل مورد علاقه خودت رو پیدا کن.
+                        </p>
+
+                    </div>
+
+
+                    <a href="#products" class="view-all">
+                        مشاهده همه
+                    </a>
+
+                </div>
+
+
+
+                <!-- کارت های دسته بندی -->
+                <div class="categories-grid">
+
+
+                    <!-- دسته بندی مردانه -->
+                    <a href="#products" class="category-card">
+
+                        <img
+                            src="images/men.jpg"
+                            alt="پوشاک مردانه"
+                        >
+
+                        <div class="category-overlay">
+
+                            <span class="category-number">
+                                01
+                            </span>
+
+                            <h3>
+                                پوشاک مردانه
+                            </h3>
+
+                            <span class="category-link">
+                                مشاهده مجموعه ←
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+
+                    <!-- دسته بندی زنانه -->
+                    <a href="#products" class="category-card">
+
+                        <img
+                            src="images/women.jpg"
+                            alt="پوشاک زنانه"
+                        >
+
+                        <div class="category-overlay">
+
+                            <span class="category-number">
+                                02
+                            </span>
+
+                            <h3>
+                                پوشاک زنانه
+                            </h3>
+
+                            <span class="category-link">
+                                مشاهده مجموعه ←
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+
+                    <!-- دسته بندی کفش -->
+                    <a href="#products" class="category-card">
+
+                        <img
+                            src="images/shoes.jpg"
+                            alt="کفش و اکسسوری"
+                        >
+
+                        <div class="category-overlay">
+
+                            <span class="category-number">
+                                03
+                            </span>
+
+                            <h3>
+                                کفش و اکسسوری
+                            </h3>
+
+                            <span class="category-link">
+                                مشاهده مجموعه ←
+                            </span>
+
+                        </div>
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+        </section>
+<!-- PRODUCTS SECTION -->
+
+<section class="products-section" id="products">
+
+    <div class="products-container">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-eyebrow">
+                    NOVA BEST SELLERS
+                </span>
+
+                <h2>محصولات پرفروش</h2>
+
+                <p>محبوب‌ترین انتخاب‌های مشتریان ما</p>
+            </div>
+
+            <a href="#products" class="view-all">
+                مشاهده همه محصولات
+            </a>
+
+        </div>
+
+        <div class="products-grid">
+
+            <!-- محصول اول -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <img src="images/product1.jpg"
+                         alt="تیشرت سفید">
+
+                    <span class="product-badge">
+                        جدید
+                    </span>
+
+                    <button class="favorite-btn">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        پوشاک مردانه
+                    </span>
+
+                    <h3>تیشرت نخی کلاسیک</h3>
+
+                    <div class="product-price">
+                        ۵۹۰,۰۰۰ تومان
+                    </div>
+
+                    <a href="product.html#product1" class="product-btn">مشاهده محصول</a>
+
+                </div>
+
+            </article>
+
+
+            <!-- محصول دوم -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <img src="images/product2.jpg"
+                         alt="شلوار جین">
+
+                    <span class="product-badge discount">
+                        ۲۰٪ تخفیف
+                    </span>
+
+                    <button class="favorite-btn">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        پوشاک مردانه
+                    </span>
+
+                    <h3>شلوار جین کلاسیک</h3>
+
+                    <div class="product-price">
+                        <del>۱,۵۰۰,۰۰۰</del>
+                        ۱,۲۰۰,۰۰۰ تومان
+                    </div>
+
+                    <a href="product.html#product2" class="product-btn">مشاهده محصول</a>
+
+                </div>
+
+            </article>
+
+
+            <!-- محصول سوم -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <img src="images/product3.jpg"
+                         alt="هودی اسپرت">
+
+                    <span class="product-badge">
+                        پرفروش
+                    </span>
+
+                    <button class="favorite-btn">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        پوشاک اسپرت
+                    </span>
+
+                    <h3>هودی اسپرت NOVA</h3>
+
+                    <div class="product-price">
+                        ۹۸۰,۰۰۰ تومان
+                    </div>
+
+                    <a href="product.html#product3" class="product-btn">مشاهده محصول</a>
+
+                </div>
+
+            </article>
+
+
+            <!-- محصول چهارم -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <img src="images/product4.jpg"
+                         alt="کتانی اسپرت">
+
+                    <button class="favorite-btn">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <span class="product-category">
+                        کفش و اکسسوری
+                    </span>
+
+                    <h3>کتانی اسپرت روزمره</h3>
+
+                    <div class="product-price">
+                        ۲,۴۵۰,۰۰۰ تومان</div>
+
+                    <a href="product.html#product4" class="product-btn">مشاهده محصول</a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- SPECIAL OFFER SECTION -->
+
+<section class="sale-section" id="sale">
+
+    <div class="sale-container">
+
+        <div class="sale-content">
+
+            <span class="sale-eyebrow">
+                NOVA SPECIAL OFFER
+            </span>
+
+            <h2>حراج ویژه فصل</h2>
+
+            <div class="sale-discount">
+                تا ۴۰٪ تخفیف
+            </div>
+
+            <p>
+                فرصتی استثنایی برای تغییر استایل شما.
+                محصولات منتخب را با قیمت ویژه تهیه کنید.
+            </p>
+
+            <a href="#products" class="sale-btn">
+                همین حالا خرید کنید ←
+            </a>
+
+            <span class="sale-note">
+                برای مدت محدود
+            </span>
+
+        </div>
+
+        <div class="sale-image">
+
+            <img src="images/sale.jpg"
+                 alt="حراج ویژه پوشاک">
+
+        </div>
+
+    </div>
+
+</section>
+<!-- STORE SERVICES -->
+
+<section class="services-section">
+
+    <div class="services-container">
+
+        <div class="service-item">
+            <span class="service-icon">♧</span>
+            <h3>تضمین کیفیت</h3>
+            <p>محصولات با کیفیت و اصالت تضمین‌شده</p>
+        </div>
+
+        <div class="service-item">
+            <span class="service-icon">♢</span>
+            <h3>ارسال سریع</h3>
+            <p>ارسال سفارش به سراسر کشور</p>
+        </div>
+
+        <div class="service-item">
+            <span class="service-icon">↺</span>
+            <h3>۷ روز ضمانت بازگشت</h3>
+            <p>خرید مطمئن و بدون نگرانی</p>
+        </div>
+
+        <div class="service-item">
+            <span class="service-icon">♧</span>
+            <h3>پشتیبانی مشتریان</h3>
+            <p>همراه شما در تمام مراحل خرید</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT BRAND -->
+
+<section class="about-section" id="about">
+
+    <span class="section-eyebrow">
+        OUR STORY
+    </span>
+
+    <h2>فراتر از یک انتخاب ساده</h2>
+
+    <p>
+        در NOVA WEAR معتقدیم پوشاک فقط یک لباس نیست؛
+        بلکه بیانگر شخصیت و سبک زندگی شماست.
+        هدف ما ارائه محصولاتی با طراحی مدرن،
+        کیفیت بالا و تجربه خریدی متفاوت است.
+    </p>
+
+    <a href="#products" class="btn-primary">
+        کشف مجموعه NOVA
+    </a>
+
+</section>
+<!-- FAQ SECTION -->
+
+<section class="faq-section" id="faq">
+
+    <div class="faq-container">
+
+        <div class="faq-heading">
+
+            <span class="section-eyebrow">
+                FREQUENTLY ASKED QUESTIONS
+            </span>
+
+            <h2>سؤالات متداول</h2>
+
+            <p>پاسخ به رایج‌ترین سؤالات شما</p>
+
+        </div>
+
+        <details class="faq-item">
+
+            <summary>
+                سفارش‌ها چند روزه ارسال می‌شوند؟
+            </summary>
+
+            <p>
+                سفارش‌ها معمولاً بین ۲ تا ۵ روز کاری
+                به مقصد مورد نظر ارسال می‌شوند.
+            </p>
+
+        </details>
+
+        <details class="faq-item">
+
+            <summary>
+                آیا امکان تعویض یا بازگشت کالا وجود دارد؟
+            </summary>
+
+            <p>
+                بله، تا ۷ روز پس از دریافت سفارش
+                طبق شرایط فروشگاه امکان بازگشت کالا وجود دارد.
+            </p>
+
+        </details>
+
+        <details class="faq-item">
+
+            <summary>
+                چطور سایز مناسب خودم را انتخاب کنم؟
+            </summary>
+
+            <p>
+                در صفحه جزئیات هر محصول می‌توانید
+                سایز مورد نظر خود را انتخاب کنید.
+            </p>
+
+        </details>
+
+        <details class="faq-item">
+
+            <summary>
+                هزینه ارسال چقدر است؟
+            </summary>
+
+            <p>
+                ارسال سفارش‌های بالای ۲ میلیون تومان
+                رایگان است.
+            </p>
+
+        </details>
+
+        <details class="faq-item">
+
+            <summary>
+                چگونه با پشتیبانی ارتباط برقرار کنم؟
+            </summary>
+
+            <p>
+                از طریق اطلاعات تماس موجود
+                در پایین صفحه می‌توانید با ما ارتباط برقرار کنید.
+            </p>
+
+        </details>
+
+    </div>
+
+</section>
+
+
+<!-- NEWSLETTER SECTION -->
+
+<section class="newsletter-section" id="newsletter">
+
+    <div class="newsletter-container">
+
+        <span class="section-eyebrow">
+            JOIN THE NOVA CLUB
+        </span>
+
+        <h2>از جدیدترین‌ها باخبر شو!</h2>
+
+        <p>
+            برای اطلاع از کالکشن‌های جدید،
+            تخفیف‌ها و پیشنهادهای ویژه عضو خبرنامه شوید.
+        </p>
+
+        <form class="newsletter-form"
+              action="index.html#newsletter-message">
+
+            <input type="email"
+                   placeholder="آدرس ایمیل شما"
+                   aria-label="آدرس ایمیل"
+                   required>
+
+            <button type="submit">
+                عضویت در خبرنامه
+            </button>
+
+        </form>
+
+        <p class="newsletter-message" id="newsletter-message">
+            این فرم نمایشی است و اطلاعات ذخیره نمی‌شود.
+        </p>
+
+        <span class="newsletter-note">
+            NOVA WEAR — YOUR STYLE, YOUR IDENTITY
+        </span>
+
+    </div>
+
+</section>
+    </main>
+    <!-- FOOTER -->
+
+<footer class="site-footer" id="contact">
+
+    <div class="footer-container">
+
+        <!-- معرفی فروشگاه -->
+
+        <div class="footer-about">
+
+            <h2 class="footer-logo">NOVA WEAR</h2>
+
+            <p>
+                تجربه‌ای متفاوت از خرید پوشاک،
+                با طراحی مدرن و کیفیت ماندگار.
+            </p>
+
+        </div>
+
+
+        <!-- دسترسی سریع -->
+
+        <div class="footer-column">
+
+            <h3>دسترسی سریع</h3>
+
+            <a href="#">صفحه اصلی</a>
+            <a href="#products">محصولات</a>
+            <a href="#categories">دسته‌بندی‌ها</a>
+            <a href="#sale">تخفیف‌ها</a>
+            <a href="#about">درباره ما</a>
+
+        </div>
+
+
+        <!-- خدمات مشتریان -->
+
+        <div class="footer-column">
+
+            <h3>خدمات مشتریان</h3>
+
+            <a href="#">راهنمای خرید</a>
+            <a href="#">شرایط ارسال</a>
+            <a href="#">بازگشت کالا</a>
+            <a href="#faq">سؤالات متداول</a>
+
+        </div>
+
+
+        <!-- اطلاعات تماس -->
+
+        <div class="footer-column">
+
+            <h3>ارتباط با ما</h3>
+
+            <p>تهران، ایران</p>
+
+            <p>۰۲۱-۰۰۰۰۰۰۰۰</p>
+
+            <p>info@novawear.example</p>
+
+            <div class="social-links">
+
+                <a href="#">IG</a>
+                <a href="#">TG</a>
+                <a href="#">WA</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- پایین فوتر -->
+
+    <div class="footer-bottom">
+        <p class="developer-credit" dir="ltr">
+    Designed &amp; Developed by
+    <span>Mehdi Tamimi</span>
+    </p>
+        <p>
+            تمامی حقوق برای NOVA WEAR محفوظ است.
+        </p>
+
+        <span>
+            Designed with HTML &amp; CSS | 2026
+        </span>
+
+    </div>
+
+</footer>
+
+<a href="#" class="back-to-top" title="بازگشت به بالا" aria-label="بازگشت به بالا">
+    ↑
+</a>
+</body>
+
+</html>

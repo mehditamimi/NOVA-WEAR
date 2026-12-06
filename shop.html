@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>فروشگاه | NOVA WEAR</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- نوار اطلاع رسانی -->
+
+    <div class="topbar">
+        <p>ارسال رایگان برای سفارش‌های بالای ۲ میلیون تومان</p>
+    </div>
+
+
+    <!-- هدر -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">NOVA</span>
+                <span class="brand-subtitle">WEAR</span>
+            </a>
+
+            <nav class="main-nav">
+
+                <a href="index.html" class="nav-link">
+                    صفحه اصلی
+                </a>
+
+                <a href="index.html#categories" class="nav-link">
+                    دسته‌بندی‌ها
+                </a>
+
+                <a href="shop.html" class="nav-link active">
+                    فروشگاه
+                </a>
+
+                <a href="index.html#sale" class="nav-link">
+                    تخفیف‌ها
+                </a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="#shop-products" class="action-icon"
+                   aria-label="مشاهده محصولات">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href="login.html" class="action-icon"
+                   aria-label="حساب کاربری">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+
+                <a href="cart.html" class="action-icon"
+                   aria-label="سبد خرید">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                    <span class="shopping-count">۰</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- عنوان صفحه -->
+
+        <section class="shop-banner">
+
+            <div class="breadcrumb">
+
+                <a href="index.html">صفحه اصلی</a>
+
+                <span>/</span>
+
+                <span>فروشگاه</span>
+
+            </div>
+
+            <span class="section-eyebrow">
+                NOVA COLLECTION
+            </span>
+
+            <h1>فروشگاه پوشاک</h1>
+
+            <p>استایل خودت را از میان مجموعه محصولات ما انتخاب کن.</p>
+
+        </section>
+
+
+        <!-- محتوای فروشگاه -->
+
+        <section class="shop-layout" id="shop-products">
+
+
+            <!-- سایدبار فیلتر -->
+
+            <aside class="shop-sidebar">
+
+                <form>
+
+                    <div class="filter-heading">
+
+                        <h2>فیلتر محصولات</h2>
+
+                        <button type="reset">پاک کردن</button>
+
+                    </div>
+
+
+                    <!-- دسته بندی -->
+
+                    <details class="filter-group" open>
+
+                        <summary>دسته‌بندی</summary>
+
+                        <label>
+                            <input type="checkbox">
+                            پوشاک مردانه
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            پوشاک زنانه
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            کفش
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            اکسسوری
+                        </label>
+
+                    </details>
+
+
+                    <!-- قیمت -->
+
+                    <details class="filter-group" open>
+
+                        <summary>محدوده قیمت</summary>
+
+                        <input type="range"
+                               min="0"
+                               max="5000000"
+                               value="5000000"
+                               aria-label="محدوده قیمت">
+
+                        <divclass="price-range">
+                            <span>۰ تومان</span>
+                            <span>۵ میلیون تومان</span>
+                        </divclass=>
+
+                    </details>
+
+
+                    <!-- سایز -->
+
+                    <details class="filter-group" open>
+
+                        <summary>سایز</summary>
+
+                        <div class="size-options">
+
+                            <label>
+                                <input type="checkbox">
+                                <span>S</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox">
+                                <span>M</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox">
+                                <span>L</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox">
+                                <span>XL</span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox">
+                                <span>XXL</span>
+                            </label>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- رنگ -->
+
+                    <details class="filter-group" open>
+
+                        <summary>رنگ</summary>
+
+                        <div class="color-options">
+
+                            <label>
+                                <input type="checkbox" aria-label="مشکی">
+                                <span style="background:#171717"></span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" aria-label="سفید">
+                                <span style="background:#ffffff"></span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" aria-label="کرم">
+                                <span style="background:#c9b99d"></span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" aria-label="آبی">
+                                <span style="background:#405b83"></span>
+                            </label>
+
+                            <label>
+                                <input type="checkbox" aria-label="قرمز">
+                                <span style="background:#a13b3b"></span>
+                            </label>
+
+                        </div>
+
+                    </details>
+
+                    <button type="button" class="filter-btn">
+                        اعمال فیلتر
+                    </button>
+
+                </form>
+
+            </aside>
+
+
+            <!-- لیست محصولات -->
+
+            <div class="shop-results">
+
+                <div class="shop-toolbar">
+
+                    <p>نمایش ۱۲ محصول</p>
+
+                    <select aria-label="مرتب سازی محصولات">
+
+                        <option>جدیدترین محصولات</option>
+                        <option>پرفروش‌ترین</option>
+                        <option>ارزان‌ترین</option>
+                        <option>گران‌ترین</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="shop-grid">
+
+
+                    <!-- محصول ۱ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+
+                            <img src="images/product1.jpg"
+                                 alt="تیشرت نخی">
+
+                            <span class="product-badge">جدید</span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">مردانه</span>
+
+                            <h3>تیشرت نخی کلاسیک</h3>
+
+                            <div class="product-price">
+                                ۵۹۰,۰۰۰ تومان
+                            </div><a href="product.html#product1" class="product-btn">
+                                مشاهده محصول
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۲ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+
+                            <img src="images/product2.jpg"
+                                 alt="شلوار جین">
+
+                            <span class="product-badge discount">
+                                ۲۰٪ تخفیف
+                            </span>
+
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">مردانه</span>
+
+                            <h3>شلوار جین کلاسیک</h3>
+
+                            <div class="product-price">
+                                <del>۱,۵۰۰,۰۰۰</del>
+                                ۱,۲۰۰,۰۰۰ تومان
+                            </div>
+                            <a href="product.html#product2" class="product-btn">
+                             مشاهده محصول
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۳ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product3.jpg" alt="هودی">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">اسپرت</span>
+
+                            <h3>هودی اسپرت NOVA</h3>
+
+                            <div class="product-price">
+                                ۹۸۰,۰۰۰ تومان
+                            </div>
+                            <a href="product.html#product3" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۴ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product4.jpg" alt="کتانی">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">کفش</span>
+
+                            <h3>کتانی اسپرت روزمره</h3>
+
+                            <div class="product-price">
+                                ۲,۴۵۰,۰۰۰ تومان
+                            </div>
+                            <a href="product.html#product4" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۵ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product5.jpg" alt="پیراهن">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">مردانه</span>
+
+                            <h3>پیراهن رسمی مردانه</h3>
+
+                            <div class="product-price">
+                                ۸۹۰,۰۰۰ تومان
+                            </div><a href="product.html#product5" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۶ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product6.jpg" alt="کت">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">مردانه</span>
+
+                            <h3>کت مدرن NOVA</h3>
+
+                            <div class="product-price">
+                                ۲,۹۰۰,۰۰۰ تومان
+                            </div><a href="product.html#product6" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۷ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product7.jpg" alt="لباس زنانه">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">زنانه</span>
+
+                            <h3>لباس مجلسی زنانه</h3>
+
+                            <div class="product-price">۱,۸۹۰,۰۰۰ تومان
+                            </div><a href="product.html#product7" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۸ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product8.jpg" alt="کیف">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">اکسسوری</span>
+
+                            <h3>کیف کلاسیک</h3>
+
+                            <div class="product-price">
+                                ۱,۴۵۰,۰۰۰ تومان
+                            </div><a href="product.html#product8" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۹ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product9.jpg" alt="ساعت">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">اکسسوری</span>
+
+                            <h3>ساعت مینیمال</h3>
+
+                            <div class="product-price">
+                                ۳,۲۰۰,۰۰۰ تومان
+                            </div><a href="product.html#product9" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۱۰ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product10.jpg" alt="عینک">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">اکسسوری</span>
+
+                            <h3>عینک آفتابی کلاسیک</h3>
+
+                            <div class="product-price">
+                                ۷۹۰,۰۰۰ تومان
+                            </div><a href="product.html#product10" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۱۱ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product11.jpg" alt="کفش">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">کفش</span>
+
+                            <h3>کتانی سفید NOVA</h3>
+
+                            <div class="product-price">
+                                ۱,۹۸۰,۰۰۰ تومان
+                            </div><a href="product.html#product11" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- محصول ۱۲ -->
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+                            <img src="images/product12.jpg" alt="تیشرت">
+                        </div>
+
+                        <div class="product-info">
+
+                            <span class="product-category">مردانه</span>
+
+                            <h3>تیشرت مشکی اورسایز</h3>
+
+                            <div class="product-price">
+                                ۶۹۰,۰۰۰ تومان
+                            </div><a href="product.html#product12" class="product-btn">
+    مشاهده محصول
+</a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- فوتر -->
+
+    <footer class="site-footer">
+
+        <div class="shop-footer">
+
+            <h2 class="footer-logo">NOVA WEAR</h2>
+
+            <p>استایل متفاوت، انتخاب متفاوت.</p>
+
+            <a href="index.html">
+                بازگشت به صفحه اصلی
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>تمامی حقوق برای NOVA WEAR محفوظ است.</p>
+
+            <span>HTML &amp; CSS | 2026</span>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سبد خرید | NOVA WEAR</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="topbar">
+        <p>ارسال رایگان برای سفارش‌های بالای ۲ میلیون تومان</p>
+    </div>
+
+    <!-- هدر سایت -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">NOVA</span>
+                <span class="brand-subtitle">WEAR</span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">صفحه اصلی</a>
+                <a href="shop.html" class="nav-link">فروشگاه</a>
+                <a href="index.html#categories" class="nav-link">دسته‌بندی‌ها</a>
+                <a href="index.html#sale" class="nav-link">تخفیف‌ها</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="shop.html" class="action-icon" aria-label="فروشگاه">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href="login.html" class="action-icon" aria-label="حساب کاربری">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+
+                <a href="cart.html" class="action-icon" aria-label="سبد خرید">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="shopping-count">۲</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- عنوان صفحه -->
+
+    <main class="cart-page">
+
+        <div class="cart-heading">
+
+            <span class="section-eyebrow">YOUR SHOPPING BAG</span>
+
+            <h1>سبد خرید شما</h1>
+
+            <p>۲ محصول در سبد خرید شما قرار دارد.</p>
+
+        </div>
+
+
+        <div class="cart-layout">
+
+
+            <!-- محصولات سبد خرید -->
+
+            <div class="cart-items">
+
+                <div class="cart-items-heading">
+                    <h2>محصولات انتخاب‌شده</h2>
+                    <span>۲ محصول</span>
+                </div>
+
+
+                <!-- محصول اول -->
+
+                <article class="cart-item">
+
+                    <a href="product.html#product1">
+                        <img src="images/product1.jpg" alt="تیشرت سفید">
+                    </a>
+
+                    <div class="cart-item-info">
+
+                        <span class="product-category">پوشاک مردانه</span>
+
+                        <h3>تیشرت نخی کلاسیک</h3>
+
+                        <p>رنگ: سفید | سایز: M</p>
+
+                        <strong>۵۹۰,۰۰۰ تومان</strong>
+
+                        <div class="cart-item-actions">
+
+                            <label>
+                                تعداد:
+                                <input type="number" min="1" max="10" value="1" aria-label="تعداد تیشرت">
+                            </label>
+
+                            <button type="button" class="remove-item">
+                                <i class="fa-regular fa-trash-can"></i>
+                                حذف
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- محصول دوم -->
+
+                <article class="cart-item">
+
+                    <a href="product.html#product2">
+                        <img src="images/product2.jpg" alt="شلوار جین">
+                    </a>
+
+                    <div class="cart-item-info">
+
+                        <span class="product-category">پوشاک مردانه</span>
+
+                        <h3>شلوار جین کلاسیک</h3>
+
+                        <p>رنگ: آبی | سایز: ۳۲</p>
+
+                        <strong>۱,۲۰۰,۰۰۰ تومان</strong>
+
+                        <div class="cart-item-actions">
+
+                            <label>
+                                تعداد:
+                                <input type="number" min="1" max="10" value="1" aria-label="تعداد شلوار">
+                            </label>
+
+                            <button type="button" class="remove-item">
+                                <i class="fa-regular fa-trash-can"></i>
+                                حذف
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <a href="shop.html" class="continue-shopping">
+                    <i class="fa-solid fa-arrow-right"></i>
+                    ادامه خرید از فروشگاه
+                </a>
+
+            </div>
+
+
+            <!-- خلاصه سفارش -->
+
+            <aside class="order-summary">
+
+                <h2>خلاصه سفارش</h2>
+
+                <div class="order-row">
+                    <span>جمع محصولات</span>
+                    <strong>۱,۷۹۰,۰۰۰ تومان</strong>
+                </div>
+
+                <div class="order-row">
+                    <span>هزینه ارسال</span>
+                    <strong>۶۰,۰۰۰ تومان</strong>
+                </div>
+
+                <div class="order-row">
+                    <span>تخفیف</span>
+                    <strong>۰ تومان</strong>
+                </div>
+
+                <div class="order-total">
+                    <span>مبلغ نهایی</span>
+                    <strong>۱,۸۵۰,۰۰۰ تومان</strong>
+                </div>
+
+
+                <!-- کد تخفیف -->
+
+                <div class="coupon-box">
+
+                    <label for="coupon">کد تخفیف دارید؟</label>
+
+                    <div class="coupon-input">
+
+                        <input type="text" id="coupon" placeholder="کد تخفیف">
+
+                        <button type="button">
+                            اعمال
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <a href="login.html" class="checkout-btn">
+                    ادامه فرایند خرید
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+                <p class="secure-payment">
+                    <i class="fa-solid fa-lock"></i>
+                    خرید امن و مطمئن
+                </p>
+
+                <p class="cart-demo-note">
+                    این سبد خرید نسخه نمایشی فروشگاه است.
+                </p>
+
+            </aside>
+
+        </div>
+
+
+        <!-- مزایای خرید -->
+
+        <div class="cart-benefits">
+
+            <div>
+                <i class="fa-solid fa-truck"></i>
+                <h3>ارسال سریع</h3>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>تضمین کیفیت</h3>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-rotate-left"></i>
+                <h3>۷ روز ضمانت بازگشت</h3>
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- فوتر -->
+
+    <footer class="site-footer">
+
+        <div class="shop-footer">
+
+            <h2 class="footer-logo">NOVA WEAR</h2>
+
+            <p>استایل متفاوت، انتخاب متفاوت.</p>
+
+            <a href="index.html">بازگشت به صفحه اصلی</a>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>تمامی حقوق برای NOVA WEAR محفوظ است.</p>
+            <span>HTML &amp; CSS | 2026</span>
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ورود و ثبت‌نام | NOVA WEAR</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="topbar">
+        <p>ارسال رایگان برای سفارش‌های بالای ۲ میلیون تومان</p>
+    </div>
+
+    <!-- هدر سایت -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="brand">
+                <span class="brand-name">NOVA</span>
+                <span class="brand-subtitle">WEAR</span>
+            </a>
+
+            <nav class="main-nav">
+
+                <a href="index.html" class="nav-link">صفحه اصلی</a>
+
+                <a href="shop.html" class="nav-link">فروشگاه</a>
+
+                <a href="index.html#categories" class="nav-link">دسته‌بندی‌ها</a>
+
+                <a href="index.html#sale" class="nav-link">تخفیف‌ها</a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="shop.html" class="action-icon" aria-label="فروشگاه">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+
+                <a href="login.html" class="action-icon" aria-label="حساب کاربری">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+
+                <a href="cart.html" class="action-icon" aria-label="سبد خرید">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- صفحه ورود و ثبت نام -->
+
+    <main class="auth-page">
+
+        <div class="auth-container">
+
+            <div class="auth-content">
+
+                <span class="section-eyebrow">
+                    WELCOME TO NOVA
+                </span>
+
+                <h1>به دنیای NOVA خوش آمدید</h1>
+
+                <p class="auth-description">
+                    استایل شخصی شما از اینجا شروع می‌شود.
+                </p>
+
+
+                <!-- انتخاب فرم -->
+
+                <input type="radio"
+                       name="auth-tab"
+                       id="login-tab"
+                       class="auth-radio"
+                       checked>
+
+                <input type="radio"
+                       name="auth-tab"
+                       id="register-tab"
+                       class="auth-radio">
+
+                <div class="auth-tabs">
+
+                    <label for="login-tab">
+                        ورود به حساب
+                    </label>
+
+                    <label for="register-tab">
+                        ثبت‌نام
+                    </label>
+
+                </div>
+
+
+                <!-- فرم ورود -->
+
+                <div class="login-panel">
+
+                    <form action="login.html#auth-demo" method="get">
+
+                        <div class="auth-field">
+
+                            <label for="login-email">
+                                آدرس ایمیل
+                            </label>
+
+                            <input type="email"
+                                   id="login-email"
+                                   placeholder="example@email.com"
+                                   required>
+
+                        </div>
+
+                        <div class="auth-field">
+
+                            <label for="login-password">
+                                رمز عبور
+                            </label>
+
+                            <input type="password"
+                                   id="login-password"
+                                   placeholder="رمز عبور خود را وارد کنید"
+                                   minlength="8"
+                                   required>
+
+                        </div>
+
+                        <div class="auth-options">
+
+                            <label>
+                                <input type="checkbox">
+                                مرا به خاطر بسپار
+                            </label><a href="#auth-demo">
+                                فراموشی رمز عبور
+                            </a>
+
+                        </div>
+
+                        <button type="submit" class="auth-submit">
+                            ورود به حساب کاربری
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+
+                    </form>
+
+                    <p class="auth-switch">
+                        هنوز حساب کاربری ندارید؟
+
+                        <label for="register-tab">
+                            ثبت‌نام کنید
+                        </label>
+                    </p>
+
+                </div>
+
+
+                <!-- فرم ثبت نام -->
+
+                <div class="register-panel">
+
+                    <form action="login.html#auth-demo" method="get">
+
+                        <div class="auth-field">
+
+                            <label for="fullname">
+                                نام و نام خانوادگی
+                            </label>
+
+                            <input type="text"
+                                   id="fullname"
+                                   placeholder="نام کامل شما"
+                                   required>
+
+                        </div>
+
+                        <div class="auth-field">
+
+                            <label for="register-email">
+                                آدرس ایمیل
+                            </label>
+
+                            <input type="email"
+                                   id="register-email"
+                                   placeholder="example@email.com"
+                                   required>
+
+                        </div>
+
+                        <div class="auth-field">
+
+                            <label for="phone">
+                                شماره موبایل
+                            </label>
+
+                            <input type="tel"
+                                   id="phone"
+                                   placeholder="09123456789"
+                                   pattern="09[0-9]{9}"
+                                   required>
+
+                        </div>
+
+                        <div class="auth-field">
+
+                            <label for="register-password">
+                                رمز عبور
+                            </label>
+
+                            <input type="password"
+                                   id="register-password"
+                                   placeholder="حداقل ۸ کاراکتر"
+                                   minlength="8"
+                                   required>
+
+                        </div>
+
+                        <div class="auth-options">
+
+                            <label>
+                                <input type="checkbox" required>
+                                قوانین و شرایط فروشگاه را می‌پذیرم.
+                            </label>
+
+                        </div>
+
+                        <button type="submit" class="auth-submit">
+                            ایجاد حساب کاربری
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+
+                    </form>
+
+                    <p class="auth-switch">
+
+                        قبلاً ثبت‌نام کرده‌اید؟
+
+                        <label for="login-tab">
+                            وارد شوید
+                        </label>
+
+                    </p>
+
+                </div>
+
+
+                <!-- پیام نسخه نمایشی -->
+
+                <div class="auth-demo-message" id="auth-demo">
+
+                    <p>
+                        این فرم یک نمونه نمایشی است.
+                        اطلاعات شما ذخیره نمی‌شود.
+                    </p>
+
+                    <a href="login.html">بستن پیام</a>
+
+                </div>
+
+                <p class="auth-note">
+                    این صفحه فقط برای نمایش رابط کاربری طراحی شده است.
+                </p>
+
+            </div>
+
+
+            <!-- تصویر سمت چپ -->
+
+            <div class="auth-image">
+
+                <img src="images/hero.jpg" alt="کالکشن NOVA WEAR"><div class="auth-image-overlay">
+
+                    <span>NOVA WEAR</span>
+
+                    <h2>
+                        YOUR STYLE.
+                        <br>
+                        YOUR IDENTITY.
+                    </h2>
+
+                    <p>استایل متفاوت، انتخاب متفاوت.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- فوتر -->
+
+    <footer class="site-footer">
+
+        <div class="shop-footer">
+
+            <h2 class="footer-logo">NOVA WEAR</h2>
+
+            <p>استایل متفاوت، انتخاب متفاوت.</p>
+
+            <a href="index.html">بازگشت به صفحه اصلی</a>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>تمامی حقوق برای NOVA WEAR محفوظ است.</p>
+
+            <span>HTML &amp; CSS | 2026</span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
